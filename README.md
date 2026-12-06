@@ -1,3 +1,8 @@
+> **📚 Teaching Material — Duoc UC (Archived)**  
+> Synthetic financial datasets designed by **Ana Villagrán Ibarra** for university batch-processing labs. Kept public and archived.
+
+---
+
 # Proyecto de Datos Legacy de Finanzas ABC
 
 Este proyecto proporciona los datos de entrada necesarios para un desafío de migración y modernización de procesos batch en Finanzas ABC. Los datos están organizados en archivos CSV que simulan el sistema legacy actual, utilizado para generar informes financieros y cálculos operativos. El objetivo es utilizar estos datos para migrar los procesos batch a una arquitectura moderna utilizando Spring Batch.
